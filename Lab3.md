@@ -15,5 +15,6 @@ Josh Neustrom - Student #39
 ## Known Issues
 * Sign Out - Was working on the translation page yesterday and stopped working today for no known reason
 * Tokens - Sign Out even when working does not handle token revocation properly. Known issue with Google Code with no solution published yet
-* Design - I know my pages don't look awesome yet. I am still learning Web Page design and spent more of my time troubleshooting UClassify's API which took time away from 
+* Design - I know my pages don't look awesome yet. I am still learning Web Page design and spent more of my time troubleshooting UClassify's API which took time away from building a nice looking site. 
+* Word Limit - Alchemy requires more than ten words to guarantee a sentiment rating
 
