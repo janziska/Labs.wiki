@@ -9,7 +9,7 @@
 ## Wire Diagram of Page Layout 
 
 Diagram of the Two Main Activities
-![Wire Diagram](https://github.com/janziska/Labs/blob/master/Lab4/Documentation/Lab4_Wire_Neustrom.pdf)
+![Wire ](https://github.com/janziska/Labs/blob/master/Lab4/Documentation/Lab4_Wire_Neustrom.pdf)
 
 # Pages/Activities
 
