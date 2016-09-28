@@ -15,7 +15,7 @@ Login Page for user and initial screen. Requires correct username and password f
 ### Register
 User can register basic information. All fields are required for the register button to become available. Well formed emails and longer usernames/passwords are required. Successful submission takes the user back to the  login page
 
-![Web Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Web_Register.PNG)
+![Web Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Web_Register2.PNG)
 ![Mobile Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Register.PNG)
 
 ### Home
