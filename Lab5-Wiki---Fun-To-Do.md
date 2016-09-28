@@ -1,4 +1,4 @@
-# Lab 5 - Tell Me Something Fun To Do
+# Lab 5 - Fun To Do
 ## By Joshua Neustrom (#39)
 
 ## Purpose
@@ -26,25 +26,28 @@ User can input some text about what they like to do. Afterwards, Alchemy pulls o
 ![Mobile Home](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Home.PNG)
 
 
-## Use Cases
+## Use Cases - Registration Functionality 
 
-### Case 1 - Login
-* User does not have username and password
-* User goes to register
-* User completes form (input must be well formed)
-* User proceeds to login with credentials from Local Storage
+### Case 1 - Registration of user info
+* Purpose - User submits information to for a personal login
+* Test Results - no place to submit info
+* Solution - Add registration page
+![Mobile Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Register.PNG)
 
-### Case 2 - Register
-* User does not want to enter a strong password (prefers 1234 from Sapceballs)
-* User is restriceted from fully registering until gives password of at least six characters and a well formed email
+### Case 2 - Registration allows login under custom credentials
+* Purpose - User submits information to for a personal login
+* Test Results - user information is not persistent
+* Solution - Add local storage of user info
+![Case2](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Case2.PNG)
 
-### Case 3 - Fun Ideas
-* User is very board
-* User logs in and writes down the stuff they used to enjoy doing
-* User gets a list of fun ideas and addresses 
+### Case 3 - User registration contains valid info
+* Purpose - User submits information to for a personal login
+* Test Results - Invalid user info can be submitted
+* Solution - Add form validation
+![Case3](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Case3.PNG)
 
 ## Known Issues
 * Photos do not display from FourSquare, was unable to figure out how to get the sizing to read in properly
-* Microsoft Knowledge service is what I originally intended to use, but I was unable to get the username and password with the pre header working properly. TA helping me recommended switching back to another Alchemy service
+* Microsoft Knowledge service is what I originally intended to use, but I was unable to get the username and password with the pre-header working properly. TA helping me recommended switching back to another Alchemy service
 * Could not figure out how to handle poorly formed input or hostile input on the home screen
 * Could not get the angular explanations on why a user input was poorly formed to appear properly on the registration form.
