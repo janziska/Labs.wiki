@@ -47,6 +47,7 @@ User can input some text about what they like to do. Afterwards, Alchemy pulls o
 ![Case3](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Case3.PNG)
 
 ## Known Issues
+* Test Case - Not sure what was expected, TA said not to focus on it since not covered in class. I did manual testing because I was not sure about how to use Karma from end of the Tutorial (not covered) 
 * Photos do not display from FourSquare, was unable to figure out how to get the sizing to read in properly
 * Microsoft Knowledge service is what I originally intended to use, but I was unable to get the username and password with the pre-header working properly. TA helping me recommended switching back to another Alchemy service
 * Could not figure out how to handle poorly formed input or hostile input on the home screen
