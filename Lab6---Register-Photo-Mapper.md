@@ -8,7 +8,7 @@ Takes user registration and photo then displays location with photo on a map.
 ## Wire Diagram
 Mock-up of the pages for planning purposes
 
-![wire](https://github.com/janziska/Labs/blob/master/Lab6/Documentation/Lab6_Wire_Neustrom.pdf)
+![wire](https://github.com/janziska/Labs/blob/master/Lab6/Documentation/Lab6_Wire_Neustrom.png)
 
 ## Pages (Mobile and Web Versions)
 
