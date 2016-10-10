@@ -35,6 +35,21 @@ User can input some text about what they like to do. Afterwards, Alchemy pulls o
 ![Web Home](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Web_Home.PNG)
 ![Mobile Home](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Home.PNG)
 
+## Speed Test
+
+Speed tests on all three pages ranged from 72 to 73. Good points were CSS placement and lack of URL redirects.
+
+Some of the markdowns appear on functionality native to Ionic including (JavaScript not at bottom and compress componets with GZip and Use Cookie Free Domains)
+
+To comply with the above requests would either break the Ionic framework structure or cutoff needed services such as Google Maps.
+
+![Home Test](https://github.com/janziska/Labs/blob/master/Lab7/Documentation/YSlow%20Speed%20Test%20Home.PNG)
+
+![Login Test](https://github.com/janziska/Labs/blob/master/Lab7/Documentation/YSlow%20Speed%20Test%20Login.PNG)
+
+![Register Test](https://github.com/janziska/Labs/blob/master/Lab7/Documentation/YSlow%20Speed%20Test%20Register.PNG)
+
+
 
 ## Use Cases - Registration Functionality 
 
