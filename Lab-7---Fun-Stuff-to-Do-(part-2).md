@@ -1,4 +1,4 @@
-# Lab 5 - Fun To Do
+# Lab 7 - Fun Stuff to Do (part 2)
 ## By Joshua Neustrom (#39)
 
 ## Purpose
