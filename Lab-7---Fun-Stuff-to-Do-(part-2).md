@@ -3,7 +3,15 @@
 
 ## Purpose
 
-Gives the user ideas of local things to see and do based on them talking about their interests. Is a mashup of Alchemy Keyword and Foursquare. Takes a complex user paragraph and allows foursquare to process the information
+Gives the user ideas of local things to see and do based on them talking about their interests. Is a mashup of Alchemy Keyword and Foursquare. Takes a complex user paragraph and allows foursquare to process the information.
+
+## Source
+
+https://github.com/janziska/Labs/tree/master/Lab7/Source
+
+## Wire Diagram
+
+https://github.com/janziska/Labs/blob/master/Lab7/Documentation/Lab7_Wire_Neustrom.png
 
 ## Pages (Mobile and Web Versions)
 
@@ -18,7 +26,9 @@ User can register basic information. All fields are required for the register bu
 ![Web Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Web_Register2.PNG)
 ![Mobile Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Register.PNG)
 
-### Home
+### Home (extended)
+
+Extended this section with the GPS Location services including $cordovaGeolocation for a GPS lat and long. The information was processed by Google's Geocode to turn the coordinates into an address. Afterwards, the address was populated onto the form. 
 
 User can input some text about what they like to do. Afterwards, Alchemy pulls out some keywords and gives the user some ideas on fun places in their area from Four Square. User can enter more text to reset the images.
 
@@ -28,27 +38,10 @@ User can input some text about what they like to do. Afterwards, Alchemy pulls o
 
 ## Use Cases - Registration Functionality 
 
-### Case 1 - Registration of user info
-* Purpose - User submits information to for a personal login
-* Test Results - no place to submit info
-* Solution - Add registration page
-![Mobile Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Register.PNG)
+### Case 1
 
-### Case 2 - Registration allows login under custom credentials
-* Purpose - User submits information to for a personal login
-* Test Results - user information is not persistent
-* Solution - Add local storage of user info
-![Case2](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Case2.PNG)
-
-### Case 3 - User registration contains valid info
-* Purpose - User submits information to for a personal login
-* Test Results - Invalid user info can be submitted
-* Solution - Add form validation
-![Case3](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Case3.PNG)
+Todo - Pending getting Karma working
 
 ## Known Issues
-* Test Case - Not sure what was expected, TA said not to focus on it since not covered in class. I did manual testing because I was not sure about how to use Karma from end of the Tutorial (not covered) 
-* Photos do not display from FourSquare, was unable to figure out how to get the sizing to read in properly
-* Microsoft Knowledge service is what I originally intended to use, but I was unable to get the username and password with the pre-header working properly. TA helping me recommended switching back to another Alchemy service
-* Could not figure out how to handle poorly formed input or hostile input on the home screen
-* Could not get the angular explanations on why a user input was poorly formed to appear properly on the registration form.
+* API - Got marked down on having only one API in the last assignment (used Alchemy and Foursquare) Contacted grader to find out why marked down, and I am still waiting for a response. Used same two API's in this assignment, if I need to change, please let me know what to do differently. (I am leaving the lab 5 APIs in place for now)
+* GPS - If a building instead of a street is populated into the address field by the GeoCoder, some APIs will reject the address, if the building (like  flarsheim hall is removed, then the API works fine)
