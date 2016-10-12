@@ -73,12 +73,6 @@ Sees if the getting a usable city to fill into the form. Full address could caus
 
 
 
-## Use Cases - Registration Functionality 
-
-### Case 1
-
-Todo - Pending getting Karma working
-
 ## Known Issues
 * API - Got marked down on having only one API in the last assignment (used Alchemy and Foursquare) Contacted grader to find out why marked down, and I am still waiting for a response. Used same two API's in this assignment, if I need to change, please let me know what to do differently. (I am leaving the lab 5 APIs in place for now)
 * Unit Test - worked in tutorial, did not work in my code. TA told me it should work and it appears to be a library issue. Could not resolve with help of TA despite working on it a long time. 
