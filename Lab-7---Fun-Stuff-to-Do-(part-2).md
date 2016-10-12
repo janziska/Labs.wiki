@@ -17,13 +17,11 @@ https://github.com/janziska/Labs/blob/master/Lab7/Documentation/Lab7_Wire_Neustr
 
 ### Login Page
 Login Page for user and initial screen. Requires correct username and password from a registered user. As a failsafe, the default is user=user and password = secret. After logging in the user goes to the home screen
-![Web Login](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Web_Login.PNG)
 ![Mobile Login](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Login.PNG)
 
 ### Register
 User can register basic information. All fields are required for the register button to become available. Well formed emails and longer usernames/passwords are required. Successful submission takes the user back to the  login page
 
-![Web Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Web_Register2.PNG)
 ![Mobile Register](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Register.PNG)
 
 ### Home (extended)
