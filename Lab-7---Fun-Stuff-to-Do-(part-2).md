@@ -32,8 +32,7 @@ Extended this section with the GPS Location services including $cordovaGeolocati
 
 User can input some text about what they like to do. Afterwards, Alchemy pulls out some keywords and gives the user some ideas on fun places in their area from Four Square. User can enter more text to reset the images.
 
-![Web Home](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Web_Home.PNG)
-![Mobile Home](https://github.com/janziska/Labs/blob/master/Lab5/Documentation/Mobile_Home.PNG)
+![Mobile Home](https://github.com/janziska/Labs/blob/master/Lab7/Documentation/Mobile_Home.PNG)
 
 ## Speed Test
 
