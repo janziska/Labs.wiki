@@ -49,6 +49,28 @@ To comply with the above requests would either break the Ionic framework structu
 
 ![Register Test](https://github.com/janziska/Labs/blob/master/Lab7/Documentation/YSlow%20Speed%20Test%20Register.PNG)
 
+## Unit Tests
+
+I created unit tests using code that works in the tutorial but not in my project. As a result, it appears to be some sort of Java Script library issue that the TA and I could not resolve after many days of work. Before I get marked down on this, I would like to know why my code does not work.
+
+1. GPS Cord Test
+
+Sees if the GPS is giving the home screen a position. Resolved by adding Cordova Plugin
+
+![GPS](https://github.com/janziska/Labs/blob/master/Lab7/Documentation/cord-test.PNG)
+
+2. Address Test
+
+Sees if the getting a usable Geocode address to fill into the form. Resolved by giving the lat long to a Google Maps Geocoder
+
+![GPS](https://github.com/janziska/Labs/blob/master/Lab7/Documentation/addr-test.PNG)
+
+3. City Test
+
+Sees if the getting a usable city to fill into the form. Full address could cause error in FourSquare. Used string parsing to resolve.
+
+![GPS](https://github.com/janziska/Labs/blob/master/Lab7/Documentation/city-test.PNG)
+
 
 
 ## Use Cases - Registration Functionality 
@@ -59,4 +81,4 @@ Todo - Pending getting Karma working
 
 ## Known Issues
 * API - Got marked down on having only one API in the last assignment (used Alchemy and Foursquare) Contacted grader to find out why marked down, and I am still waiting for a response. Used same two API's in this assignment, if I need to change, please let me know what to do differently. (I am leaving the lab 5 APIs in place for now)
-* GPS - If a building instead of a street is populated into the address field by the GeoCoder, some APIs will reject the address, if the building (like  flarsheim hall is removed, then the API works fine)
+* Unit Test - worked in tutorial, did not work in my code. TA told me it should work and it appears to be a library issue. Could not resolve with help of TA despite working on it a long time. 
