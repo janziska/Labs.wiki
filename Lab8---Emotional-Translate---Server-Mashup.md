@@ -27,9 +27,9 @@ Client Source - https://github.com/janziska/Labs/tree/master/Lab8/Source/clientL
 1. Constructor Test - setup based JUnit functionality and tested to see if a constructor for the servlet was properly created. Passed once the JUnit was configured properly.
 ![Test1](https://github.com/janziska/Labs/blob/master/Lab8/Documentation/UnitTest1_Const.PNG)
 2. String URL Test - Setup test of the server logic for passing a URL to Google using string parameters. Failed for a single multiple word input and passed for a single word input.
-![Test1](https://github.com/janziska/Labs/blob/master/Lab8/Documentation/UnitTest2_String.PNG)
+![Test2](https://github.com/janziska/Labs/blob/master/Lab8/Documentation/UnitTest2_String.PNG)
 2. UTF URL Test - Setup test of the server logic for passing a URL to Google using UTF Encoded parameters. Passed for all types of input including multiple and single words.
-![Test1](https://github.com/janziska/Labs/blob/master/Lab8/Documentation/UnitTest3_UTD.PNG)
+![Test3](https://github.com/janziska/Labs/blob/master/Lab8/Documentation/UnitTest3_UEF.PNG)
 
 ## Enhancements from Lab 3
 1. Progress Bar hidden
