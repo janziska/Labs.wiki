@@ -2,8 +2,20 @@
 # Josh Neustrom - #39
 
 ## Website
-http://lab10-5.s3d4dedmma.us-west-2.elasticbeanstalk.com/main.html
+http://lab10-5.s3d4dedmma.us-west-2.elasticbeanstalk.com/
+
 Login Service that registers a user with a unique email. User can then login using the email to a page and see their info (except password)
+
+## Source
+https://github.com/janziska/Labs/blob/master/Lab10/
+
+Uses Node JS, Express, Angular, and HTML5. Can be hosted in Webstorm or on AWS
+
+## Database
+
+https://mlab.com/databases/lab10
+
+Used Mlabs to host a MongoDB collection
 
 ## Description of Pages
 # Register
