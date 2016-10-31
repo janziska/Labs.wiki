@@ -1,4 +1,3 @@
-# Lab 10 - AWS User Service
 # Josh Neustrom - #39
 
 ## Website
@@ -7,7 +6,7 @@ http://lab10-5.s3d4dedmma.us-west-2.elasticbeanstalk.com/
 Login Service that registers a user with a unique email. User can then login using the email to a page and see their info (except password)
 
 ## Source
-https://github.com/janziska/Labs/blob/master/Lab10/
+https://github.com/janziska/Labs/blob/master/Lab10/Source
 
 Uses Node JS, Express, Angular, and HTML5. Can be hosted in Webstorm or on AWS
 
@@ -18,15 +17,15 @@ https://mlab.com/databases/lab10
 Used Mlabs to host a MongoDB collection
 
 ## Description of Pages
-# Register
+### Register
 ![Register](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/register.PNG)
 Takes basic user info and stores the info in MongoDB. Email must be unique or the user will be registered
 
-# Login
+### Login
 ![Login](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/login.PNG)
 Logs in by finding one user with the correct email and user combination in a MongoDB collection. Assumes that the registration is the only way to add a user and so assumes each email is unique. Gets the user info and stores it in session storage and sends the user to the main page. 
 
-# Main
+### Main
 ![Main](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/main.PNG)
 Displays user's information from the registration except the password using Angular JS
 
