@@ -1,0 +1,24 @@
+# Lab 10 - AWS User Service
+# Josh Neustrom - #39
+
+## Website
+http://lab10-5.s3d4dedmma.us-west-2.elasticbeanstalk.com/main.html
+Login Service that registers a user with a unique email. User can then login using the email to a page and see their info (except password)
+
+## Description of Pages
+# Register
+![Register](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/register.PNG)
+Takes basic user info and stores the info in MongoDB. Email must be unique or the user will be registered
+
+# Login
+![Login](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/login.PNG)
+Logs in by finding one user with the correct email and user combination in a MongoDB collection. Assumes that the registration is the only way to add a user and so assumes each email is unique. Gets the user info and stores it in session storage and sends the user to the main page. 
+
+# Main
+![Main](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/main.PNG)
+Displays user's information from the registration except the password using Angular JS
+
+## Known Issues
+1. No limit on user login attempts
+2. Want better AWS logging (most logging was console.log)
+3. Mongo.js takes a bit of time to start when the page is launched. As a result, the first login may fail due to a bad connection and all others may succede
