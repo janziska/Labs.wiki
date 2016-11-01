@@ -3,7 +3,7 @@
 ## Website
 http://lab10-5.s3d4dedmma.us-west-2.elasticbeanstalk.com/
 
-Login Service that registers a user with a unique email. User can then login using the email to a page and see their info (except password)
+Login Service that registers a user with a unique email. User can then login using the email to a page and see their info (except password) Users can also delete or update info
 
 ## Source
 https://github.com/janziska/Labs/blob/master/Lab10/Source
@@ -27,7 +27,12 @@ Logs in by finding one user with the correct email and user combination in a Mon
 
 ### Main
 ![Main](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/main.PNG)
-Displays user's information from the registration except the password using Angular JS
+Displays user's information from the registration except the password using Angular JS. Users can select delete to remove their info from the database
+
+### Update
+![Update](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/update.PNG)
+Displays user's information in a form where they can edit their info and submit changes to the Mongo database
+
 
 ## Known Issues
 1. No limit on user login attempts
