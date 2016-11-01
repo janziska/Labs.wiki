@@ -10,6 +10,14 @@ https://github.com/janziska/Labs/blob/master/Lab10/Source
 
 Uses Node JS, Express, Angular, and HTML5. Can be hosted in Webstorm or on AWS
 
+## Wire Diagrams
+
+### Register
+![Register](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/reg_wired.PNG)
+
+### Login
+![Login](https://github.com/janziska/Labs/blob/master/Lab10/Documentation/login_wired.PNG)
+
 ## Database
 
 https://mlab.com/databases/lab10
